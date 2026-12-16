@@ -1,0 +1,1090 @@
+[
+ {
+  "id": "rsup-adam-malik",
+  "name": "RSUP H. Adam Malik",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Bunga Lau No. 17, Medan Tuntungan",
+  "area": "Medan Tuntungan",
+  "city": "Medan",
+  "lat": 3.5237,
+  "lon": 98.6073,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 35,
+   "source": "Data internal CareRoute",
+   "beds_available": 104,
+   "beds_total": 780
+  },
+  "rating": {
+   "value": 4.4,
+   "count": 62,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "rsud-pirngadi",
+  "name": "RSUD Dr. Pirngadi Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Prof. H.M. Yamin SH No. 47, Medan Kota",
+  "area": "Medan Kota",
+  "city": "Medan",
+  "lat": 3.5895,
+  "lon": 98.683,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 67,
+   "source": "Data internal CareRoute",
+   "beds_available": 55,
+   "beds_total": 520
+  },
+  "rating": {
+   "value": 4.2,
+   "count": 755,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "siloam-medan",
+  "name": "Siloam Hospitals Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Imam Bonjol No. 6, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5868,
+  "lon": 98.6697,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 50,
+   "source": "Data internal CareRoute",
+   "beds_available": 75,
+   "beds_total": 250
+  },
+  "rating": {
+   "value": 4.8,
+   "count": 884,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "columbia-asia-medan",
+  "name": "RS Columbia Asia Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Listrik No. 2A, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5848,
+  "lon": 98.6738,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 42,
+   "source": "Data internal CareRoute",
+   "beds_available": 55,
+   "beds_total": 180
+  },
+  "rating": {
+   "value": 4.4,
+   "count": 354,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "murni-teguh",
+  "name": "RS Murni Teguh Memorial",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Jend. Sudirman No. 20, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5879,
+  "lon": 98.6772,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 64,
+   "source": "Data internal CareRoute",
+   "beds_available": 21,
+   "beds_total": 230
+  },
+  "rating": {
+   "value": 4.2,
+   "count": 492,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "santa-elisabeth",
+  "name": "RS Santa Elisabeth Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Haji Misbah No. 7, Medan Maimun",
+  "area": "Medan Maimun",
+  "city": "Medan",
+  "lat": 3.5775,
+  "lon": 98.6838,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 81,
+   "source": "Data internal CareRoute",
+   "beds_available": 92,
+   "beds_total": 340
+  },
+  "rating": {
+   "value": 4.6,
+   "count": 562,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "royal-prima",
+  "name": "RS Royal Prima Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Ayahanda No. 68A, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5893,
+  "lon": 98.6618,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 70,
+   "source": "Data internal CareRoute",
+   "beds_available": 63,
+   "beds_total": 300
+  },
+  "rating": {
+   "value": 4.8,
+   "count": 590,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "mitra-sejati",
+  "name": "RS Mitra Sejati",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. A.H. Nasution No. 7, Medan Johor",
+  "area": "Medan Amplas",
+  "city": "Medan",
+  "lat": 3.5572,
+  "lon": 98.7042,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 71,
+   "source": "Data internal CareRoute",
+   "beds_available": 27,
+   "beds_total": 260
+  },
+  "rating": {
+   "value": 4.8,
+   "count": 746,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "methodist-medan",
+  "name": "RS Methodist Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Hang Tuah No. 8, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5762,
+  "lon": 98.6702,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 20,
+   "source": "Data internal CareRoute",
+   "beds_available": 85,
+   "beds_total": 220
+  },
+  "rating": {
+   "value": 4.7,
+   "count": 701,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "imelda-pekerja",
+  "name": "RS Imelda Pekerja Indonesia",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Bilal No. 24, Medan Timur",
+  "area": "Medan Timur",
+  "city": "Medan",
+  "lat": 3.5868,
+  "lon": 98.7012,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 74,
+   "source": "Data internal CareRoute",
+   "beds_available": 17,
+   "beds_total": 300
+  },
+  "rating": {
+   "value": 4.8,
+   "count": 317,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "haji-medan",
+  "name": "RSU Haji Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Rumah Sakit Haji, Medan Estate",
+  "area": "Medan Marelan",
+  "city": "Medan",
+  "lat": 3.6192,
+  "lon": 98.7258,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 66,
+   "source": "Data internal CareRoute",
+   "beds_available": 28,
+   "beds_total": 250
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 884,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "bunda-thamrin",
+  "name": "RS Bunda Thamrin",
+  "type": "hospital",
+  "kelas": "C",
+  "address": "Jl. Sei Batang Hari No. 28, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5758,
+  "lon": 98.6561,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 6,
+   "source": "Data internal CareRoute",
+   "beds_available": 58,
+   "beds_total": 160
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 93,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "martha-friska",
+  "name": "RS Martha Friska",
+  "type": "hospital",
+  "kelas": "C",
+  "address": "Jl. Multatuli No. 1, Medan Maimun",
+  "area": "Medan Kota",
+  "city": "Medan",
+  "lat": 3.5812,
+  "lon": 98.6892,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 67,
+   "source": "Data internal CareRoute",
+   "beds_available": 9,
+   "beds_total": 210
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 428,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "rs-usu",
+  "name": "RS Universitas Sumatera Utara",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Dr. T. Mansur No. 66, Medan Baru",
+  "area": "Medan Baru",
+  "city": "Medan",
+  "lat": 3.5642,
+  "lon": 98.6563,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 60,
+   "source": "Data internal CareRoute",
+   "beds_available": 47,
+   "beds_total": 200
+  },
+  "rating": {
+   "value": 4.6,
+   "count": 631,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "stella-maris",
+  "name": "RS Stella Maris",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Samanhudi No. 16, Medan Barat",
+  "area": "Medan Barat",
+  "city": "Medan",
+  "lat": 3.5928,
+  "lon": 98.6839,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 61,
+   "source": "Data internal CareRoute",
+   "beds_available": 64,
+   "beds_total": 250
+  },
+  "rating": {
+   "value": 4.6,
+   "count": 765,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "advent-medan",
+  "name": "RS Advent Medan",
+  "type": "hospital",
+  "kelas": "C",
+  "address": "Jl. Imam Bonjol No. 1, Medan Petisah",
+  "area": "Medan Petisah",
+  "city": "Medan",
+  "lat": 3.5883,
+  "lon": 98.6687,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 28,
+   "source": "Data internal CareRoute",
+   "beds_available": 64,
+   "beds_total": 190
+  },
+  "rating": {
+   "value": 4.4,
+   "count": 495,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "estomihi",
+  "name": "RS Estomihi",
+  "type": "hospital",
+  "kelas": "C",
+  "address": "Jl. Sisingamangaraja Km 8,5, Medan Amplas",
+  "area": "Medan Denai",
+  "city": "Medan",
+  "lat": 3.5468,
+  "lon": 98.7013,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 68,
+   "source": "Data internal CareRoute",
+   "beds_available": 6,
+   "beds_total": 120
+  },
+  "rating": {
+   "value": 4.2,
+   "count": 439,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "putri-hijau",
+  "name": "RS TK II Putri Hijau (Kesdam I/BB)",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Putri Hijau No. 17, Medan Timur",
+  "area": "Medan Timur",
+  "city": "Medan",
+  "lat": 3.5947,
+  "lon": 98.6792,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 5,
+   "source": "Data internal CareRoute",
+   "beds_available": 78,
+   "beds_total": 300
+  },
+  "rating": {
+   "value": 3.8,
+   "count": 522,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "bhayangkara-medan",
+  "name": "RS Bhayangkara TK II Medan",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. K.H. Wahid Hasyim No. 1, Medan Baru",
+  "area": "Medan Baru",
+  "city": "Medan",
+  "lat": 3.5822,
+  "lon": 98.6624,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "limited",
+   "minutes_ago": 84,
+   "source": "Data internal CareRoute",
+   "beds_available": 26,
+   "beds_total": 230
+  },
+  "rating": {
+   "value": 4.0,
+   "count": 105,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "sufina-aziz",
+  "name": "RS Sufina Aziz",
+  "type": "hospital",
+  "kelas": "C",
+  "address": "Jl. Sisingamangaraja, Medan Kota",
+  "area": "Medan Kota",
+  "city": "Medan",
+  "lat": 3.57,
+  "lon": 98.687,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "rating": {
+   "value": 4.2,
+   "count": 65,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "rsud-zainoel-abidin",
+  "name": "RSUD Dr. Zainoel Abidin",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Tgk. Daud Beureueh, Banda Aceh",
+  "area": "Banda Aceh",
+  "city": "Banda Aceh",
+  "lat": 5.5665,
+  "lon": 95.3338,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 81,
+   "source": "Data internal CareRoute",
+   "beds_available": 150,
+   "beds_total": 600
+  },
+  "rating": {
+   "value": 3.9,
+   "count": 769,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "arifin-achmad",
+  "name": "RSUD Arifin Achmad",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Diponegoro No. 2, Pekanbaru",
+  "area": "Pekanbaru",
+  "city": "Pekanbaru",
+  "lat": 0.5113,
+  "lon": 101.4442,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "mental_health"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 80,
+   "source": "Data internal CareRoute",
+   "beds_available": 76,
+   "beds_total": 450
+  },
+  "rating": {
+   "value": 4.7,
+   "count": 373,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "djamil-padang",
+  "name": "RSUP Dr. M. Djamil",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Perintis Kemerdekaan, Padang",
+  "area": "Padang",
+  "city": "Padang",
+  "lat": -0.9462,
+  "lon": 100.3683,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 14,
+   "source": "Data internal CareRoute",
+   "beds_available": 355,
+   "beds_total": 800
+  },
+  "rating": {
+   "value": 3.9,
+   "count": 112,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "moh-hoesin",
+  "name": "RSUP Dr. Mohammad Hoesin",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Jend. Sudirman Km 3,5, Palembang",
+  "area": "Palembang",
+  "city": "Palembang",
+  "lat": -2.978,
+  "lon": 104.747,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 20,
+   "source": "Data internal CareRoute",
+   "beds_available": 146,
+   "beds_total": 900
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 569,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "cipto-mangunkusumo",
+  "name": "RSUPN Dr. Cipto Mangunkusumo",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Diponegoro No. 71, Jakarta Pusat",
+  "area": "Menteng",
+  "city": "Jakarta",
+  "lat": -6.1969,
+  "lon": 106.8467,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 34,
+   "source": "Data internal CareRoute",
+   "beds_available": 207,
+   "beds_total": 1100
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 754,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "pondok-indah",
+  "name": "RS Pondok Indah - Pondok Indah",
+  "type": "hospital",
+  "kelas": "B",
+  "address": "Jl. Metro Duta Kav. UE, Jakarta Selatan",
+  "area": "Pondok Indah",
+  "city": "Jakarta",
+  "lat": -6.2653,
+  "lon": 106.784,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 10,
+   "source": "Data internal CareRoute",
+   "beds_available": 128,
+   "beds_total": 350
+  },
+  "rating": {
+   "value": 4.7,
+   "count": 723,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "hasan-sadikin",
+  "name": "RSUP Dr. Hasan Sadikin",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Pasteur No. 38, Bandung",
+  "area": "Bandung",
+  "city": "Bandung",
+  "lat": -6.8979,
+  "lon": 107.5997,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 21,
+   "source": "Data internal CareRoute",
+   "beds_available": 136,
+   "beds_total": 900
+  },
+  "rating": {
+   "value": 4.7,
+   "count": 721,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "sardjito",
+  "name": "RSUP Dr. Sardjito",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Kesehatan No. 1, Sleman",
+  "area": "Yogyakarta",
+  "city": "Yogyakarta",
+  "lat": -7.769,
+  "lon": 110.373,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 15,
+   "source": "Data internal CareRoute",
+   "beds_available": 318,
+   "beds_total": 950
+  },
+  "rating": {
+   "value": 4.3,
+   "count": 452,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "soetomo",
+  "name": "RSUD Dr. Soetomo",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Mayjen Prof. Dr. Moestopo No. 6-8, Surabaya",
+  "area": "Surabaya",
+  "city": "Surabaya",
+  "lat": -7.2686,
+  "lon": 112.7585,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 58,
+   "source": "Data internal CareRoute",
+   "beds_available": 361,
+   "beds_total": 1500
+  },
+  "rating": {
+   "value": 4.6,
+   "count": 354,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "prof-ngoerah",
+  "name": "RSUP Prof. dr. I.G.N.G. Ngoerah",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Diponegoro, Denpasar",
+  "area": "Denpasar",
+  "city": "Denpasar",
+  "lat": -8.674,
+  "lon": 115.218,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 40,
+   "source": "Data internal CareRoute",
+   "beds_available": 359,
+   "beds_total": 900
+  },
+  "rating": {
+   "value": 4.6,
+   "count": 895,
+   "source": "Data internal CareRoute"
+  }
+ },
+ {
+  "id": "wahidin",
+  "name": "RSUP Dr. Wahidin Sudirohusodo",
+  "type": "hospital",
+  "kelas": "A",
+  "address": "Jl. Perintis Kemerdekaan Km 11, Makassar",
+  "area": "Makassar",
+  "city": "Makassar",
+  "lat": -5.136,
+  "lon": 119.417,
+  "services": [
+   "emergency",
+   "general_consultation",
+   "cardiology",
+   "pediatrics",
+   "laboratory",
+   "pharmacy",
+   "radiology",
+   "maternity",
+   "dental",
+   "mental_health",
+   "vaccination"
+  ],
+  "hours": "Buka 24 jam (IGD)",
+  "availability": {
+   "status": "available",
+   "minutes_ago": 90,
+   "source": "Data internal CareRoute",
+   "beds_available": 160,
+   "beds_total": 900
+  },
+  "rating": {
+   "value": 4.2,
+   "count": 246,
+   "source": "Data internal CareRoute"
+  }
+ }
+]
